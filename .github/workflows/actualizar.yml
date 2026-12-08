@@ -1,0 +1,23 @@
+name: Actualizar datos
+on:
+  schedule:
+    - cron: '17 6 * * 1'   # cada lunes
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar CSV de unelectrico.es
+        run: |
+          for f in barometro-electricos-usados-mensual barometro-electricos-usados-provincias precios-electricos-espana precios-electricos-segunda-mano-por-modelo indice-precios-electricos-segunda-mano; do
+            curl -fsSL "https://www.unelectrico.es/datos-abiertos/$f.csv" -o "datos/$f.csv.tmp" && [ -s "datos/$f.csv.tmp" ] && mv "datos/$f.csv.tmp" "datos/$f.csv" || rm -f "datos/$f.csv.tmp"
+          done
+      - name: Guardar cambios
+        run: |
+          git config user.name "unelectrico.es"
+          git config user.email "quiero@unelectrico.es"
+          git add datos
+          git diff --cached --quiet || (git commit -m "Datos actualizados $(date +%F)" && git push)

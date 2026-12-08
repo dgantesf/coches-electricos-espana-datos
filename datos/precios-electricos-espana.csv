@@ -1,0 +1,133 @@
+﻿id,marca,version,tipo,precio_tarifa_eur_iva,autonomia_wltp_km,bateria_kwh,potencia_cv,consumo_kwh_100km,fecha,ficha
+ec3,Citroën,ë-C3 You,turismo,19700,320,44,113,16.6,2026-12-08,https://www.unelectrico.es/coches/citroen-e-c3-you/
+ec3air,Citroën,ë-C3 Aircross You,turismo,25990,303,,,16,2026-12-08,https://www.unelectrico.es/coches/citroen-e-c3-aircross-you/
+ec4,Citroën,ë-C4 You,turismo,28940,354,50,136,14.9,2026-12-08,https://www.unelectrico.es/coches/citroen-e-c4-you/
+e208,Peugeot,e-208 Style 156,turismo,36070,433,51,156,15.2,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-208-style-156/
+e2008,Peugeot,e-2008,turismo,39690,406,54,156,15.4,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-2008/
+spring,Dacia,Spring Extreme,turismo,18425,226,24,102,12.4,2026-12-08,https://www.unelectrico.es/coches/dacia-spring-extreme/
+inster,Hyundai,Inster Maxx,turismo,28150,355,,115,14.7,2026-12-08,https://www.unelectrico.es/coches/hyundai-inster-maxx/
+panda,Fiat,Grande Panda Standard,turismo,22553,320,44,113,16.8,2026-12-08,https://www.unelectrico.es/coches/fiat-grande-panda-standard/
+mg4,MG,MG4 Urban 54 kWh,turismo,27990,405,54,,16,2026-12-08,https://www.unelectrico.es/coches/mg4-urban-54-kwh/
+twingo,Renault,Twingo E-Tech,turismo,18232,263,,,16,2026-12-08,https://www.unelectrico.es/coches/renault-twingo-e-tech/
+r5,Renault,5 Evolution,turismo,31085,400,52,150,16,2026-12-08,https://www.unelectrico.es/coches/renault-5-evolution/
+b05,Leapmotor,B05 ProMax,turismo,30900,482,,,16,2026-12-08,https://www.unelectrico.es/coches/leapmotor-b05-promax/
+t03,Leapmotor,T03 Standard,turismo,17700,225,37.3,95,16,2026-12-08,https://www.unelectrico.es/coches/leapmotor-t03-standard/
+e2,Geely,E2 Standard,turismo,20280,325,,,16,2026-12-08,https://www.unelectrico.es/coches/geely-e2-standard/
+dolphin,BYD,Dolphin Surf Boost,turismo,23990,322,43.2,88,16,2026-12-08,https://www.unelectrico.es/coches/byd-dolphin-surf-boost/
+atto2,BYD,Atto 2 Active,turismo,29990,312,45,177,16,2026-12-08,https://www.unelectrico.es/coches/byd-atto-2-active/
+ev3,Kia,EV3 Air 81 kWh,turismo,41815,600,81.4,204,14.9,2026-12-08,https://www.unelectrico.es/coches/kia-ev3-air-81-kwh/
+model3,Tesla,Model 3 RWD,turismo,36990,534,60,283,13.7,2026-12-08,https://www.unelectrico.es/coches/tesla-model-3-rwd/
+chr,Toyota,C-HR+ Advance,turismo,40000,607,77,224,13.8,2026-12-08,https://www.unelectrico.es/coches/toyota-c-hr-advance/
+volkswagen-id-3-neo-life-52-kwh,Volkswagen,ID.3 Neo Life 52 kWh,turismo,35800,417,50,170,12,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-3-neo-life-52-kwh/
+volkswagen-id-3-neo-life-79-kwh,Volkswagen,ID.3 Neo Life 79 kWh,turismo,44130,629,79,231,12.6,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-3-neo-life-79-kwh/
+volkswagen-id-polo-life,Volkswagen,ID. Polo Life,turismo,35070,454,52,211,14.6,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-polo-life/
+volkswagen-id-polo-match,Volkswagen,ID. Polo Match,turismo,25995,323,37,116,13.8,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-polo-match/
+volkswagen-id-4-pro,Volkswagen,ID.4 Pro,turismo,45148,550,77,286,15.9,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-4-pro/
+volkswagen-id-7-pro-s,Volkswagen,ID.7 Pro S,turismo,58980,709,86,286,13.7,2026-12-08,https://www.unelectrico.es/coches/volkswagen-id-7-pro-s/
+skoda-elroq-50,Skoda,Elroq 50,turismo,34173,375,52,170,16,2026-12-08,https://www.unelectrico.es/coches/skoda-elroq-50/
+skoda-elroq-85,Skoda,Elroq 85,turismo,44860,581,77,286,16,2026-12-08,https://www.unelectrico.es/coches/skoda-elroq-85/
+skoda-enyaq-85,Skoda,Enyaq 85,turismo,47880,586,77,286,15,2026-12-08,https://www.unelectrico.es/coches/skoda-enyaq-85/
+cupra-born-e-boost-63-kwh,Cupra,Born E-Boost 63 kWh,turismo,35430,427,59,231,17.6,2026-12-08,https://www.unelectrico.es/coches/cupra-born-e-boost-63-kwh/
+cupra-tavascan-endurance,Cupra,Tavascan Endurance,turismo,50300,547,77,286,15.6,2026-12-08,https://www.unelectrico.es/coches/cupra-tavascan-endurance/
+opel-corsa-electric-edition,Opel,Corsa Electric Edition,turismo,35050,354,46,136,15.8,2026-12-08,https://www.unelectrico.es/coches/opel-corsa-electric-edition/
+opel-mokka-electric-edition,Opel,Mokka Electric Edition,turismo,37850,403,51,156,16,2026-12-08,https://www.unelectrico.es/coches/opel-mokka-electric-edition/
+opel-frontera-electric-edition-54-kwh,Opel,Frontera Electric Edition 54 kWh,turismo,31650,408,54,113,15.8,2026-12-08,https://www.unelectrico.es/coches/opel-frontera-electric-edition-54-kwh/
+renault-4-e-tech-evolution-40-kwh,Renault,4 E-Tech Evolution 40 kWh,turismo,30085,300,40,120,14,2026-12-08,https://www.unelectrico.es/coches/renault-4-e-tech-evolution-40-kwh/
+renault-4-e-tech-iconic-52-kwh,Renault,4 E-Tech Iconic 52 kWh,turismo,37085,400,52,150,14.7,2026-12-08,https://www.unelectrico.es/coches/renault-4-e-tech-iconic-52-kwh/
+renault-megane-e-tech-techno-67-kwh-lfp,Renault,Megane E-Tech Techno 67 kWh LFP,turismo,37685,501,67,220,16,2026-12-08,https://www.unelectrico.es/coches/renault-megane-e-tech-techno-67-kwh-lfp/
+renault-scenic-e-tech-techno-87-kwh,Renault,Scenic E-Tech Techno 87 kWh,turismo,45085,620,89,218,16.4,2026-12-08,https://www.unelectrico.es/coches/renault-scenic-e-tech-techno-87-kwh/
+mini-cooper-se,Mini,Cooper SE,turismo,35640,402,54,160,14,2026-12-08,https://www.unelectrico.es/coches/mini-cooper-se/
+smart-1-pure,Smart,#1 Pure,turismo,37050,440,49,272,17.4,2026-12-08,https://www.unelectrico.es/coches/smart-1-pure/
+smart-3-pro,Smart,#3 Pro,turismo,41760,455,49,272,16.8,2026-12-08,https://www.unelectrico.es/coches/smart-3-pro/
+volvo-ex30-essential,Volvo,EX30 Essential,turismo,35413,322,51,272,16.9,2026-12-08,https://www.unelectrico.es/coches/volvo-ex30-essential/
+nissan-leaf-engage-52-kwh,Nissan,Leaf Engage 52 kWh,turismo,37080,419,52,177,16,2026-12-08,https://www.unelectrico.es/coches/nissan-leaf-engage-52-kwh/
+ford-puma-gen-e,Ford,Puma Gen-E,turismo,35108,417,46.8,168,13.1,2026-12-08,https://www.unelectrico.es/coches/ford-puma-gen-e/
+ford-explorer-select-210-kw,Ford,Explorer Select 210 kW,turismo,50658,602,79,286,16,2026-12-08,https://www.unelectrico.es/coches/ford-explorer-select-210-kw/
+bmw-ix1-edrive20,BMW,iX1 eDrive20,turismo,49800,440,65,204,17.1,2026-12-08,https://www.unelectrico.es/coches/bmw-ix1-edrive20/
+mercedes-benz-cla-250,Mercedes-Benz,CLA 250+,turismo,54746,792,85,272,12.2,2026-12-08,https://www.unelectrico.es/coches/mercedes-benz-cla-250/
+mercedes-benz-c-400-4matic,Mercedes-Benz,Clase C eléctrico C 400 4MATIC,turismo,69800,743,94,489,14.6,2026-12-08,https://www.unelectrico.es/coches/mercedes-benz-clase-c-electrico-c-400-4matic/
+xpeng-g6-rwd-long-range,Xpeng,G6 RWD Long Range,turismo,47083,525,,296,16.2,2026-12-08,https://www.unelectrico.es/coches/xpeng-g6-rwd-long-range/
+zeekr-x-long-range,Zeekr,X Long Range,turismo,42990,440,69,272,16.4,2026-12-08,https://www.unelectrico.es/coches/zeekr-x-long-range/
+mg-mg4-electric-49-kwh-standard,MG,MG4 Electric 49 kWh Standard,turismo,31690,350,49,170,16,2026-12-08,https://www.unelectrico.es/coches/mg4-electric-49-kwh-standard/
+toyota-bz4x-advance-69-kwh,Toyota,bZ4X Advance 69 kWh,turismo,39500,568,69,224,14,2026-12-08,https://www.unelectrico.es/coches/toyota-bz4x-advance-69-kwh/
+hyundai-kona-electrico-48-kwh,Hyundai,Kona Eléctrico 48 kWh,turismo,29840,380,48,135,16,2026-12-08,https://www.unelectrico.es/coches/hyundai-kona-electrico-48-kwh/
+hyundai-ioniq-5-light-63-kwh,Hyundai,Ioniq 5 Light 63 kWh,turismo,44670,440,63,170,15.6,2026-12-08,https://www.unelectrico.es/coches/hyundai-ioniq-5-light-63-kwh/
+hyundai-ioniq-6-light-60-kwh,Hyundai,Ioniq 6 Light 60 kWh,turismo,34340,521,63,170,12.4,2026-12-08,https://www.unelectrico.es/coches/hyundai-ioniq-6-light-60-kwh/
+kia-ev3-air-58-kwh,Kia,EV3 Air 58 kWh,turismo,37040,436,55,204,15.8,2026-12-08,https://www.unelectrico.es/coches/kia-ev3-air-58-kwh/
+kia-ev4-air-58-kwh,Kia,EV4 Air 58 kWh,turismo,38715,410,55,204,14.9,2026-12-08,https://www.unelectrico.es/coches/kia-ev4-air-58-kwh/
+kia-ev4-air-81-kwh,Kia,EV4 Air 81 kWh,turismo,43990,590,78,204,14.9,2026-12-08,https://www.unelectrico.es/coches/kia-ev4-air-81-kwh/
+kia-ev6-air-63-kwh-rwd,Kia,EV6 Air 63 kWh RWD,turismo,48995,381,63,170,16.6,2026-12-08,https://www.unelectrico.es/coches/kia-ev6-air-63-kwh-rwd/
+kia-ev2-air-42-kwh,Kia,EV2 Air 42 kWh,turismo,29450,317,41,146,15.5,2026-12-08,https://www.unelectrico.es/coches/kia-ev2-air-42-kwh/
+tesla-model-y-standard,Tesla,Model Y Standard,turismo,40990,534,62,299,15.7,2026-12-08,https://www.unelectrico.es/coches/tesla-model-y-standard/
+tesla-model-y-premium-awd,Tesla,Model Y Premium AWD,turismo,52990,586,78,514,16.9,2026-12-08,https://www.unelectrico.es/coches/tesla-model-y-premium-awd/
+tesla-model-3-gran-autonomia-rwd,Tesla,Model 3 Gran Autonomía RWD,turismo,44990,750,78,320,13.8,2026-12-08,https://www.unelectrico.es/coches/tesla-model-3-gran-autonomia-rwd/
+byd-dolphin-comfort-60-kwh,BYD,Dolphin Comfort 60 kWh,turismo,36690,427,60,204,16,2026-12-08,https://www.unelectrico.es/coches/byd-dolphin-comfort-60-kwh/
+byd-seal-comfort-61-kwh,BYD,Seal Comfort 61 kWh,turismo,41990,460,61,231,15.4,2026-12-08,https://www.unelectrico.es/coches/byd-seal-comfort-61-kwh/
+byd-seal-design-82-kwh,BYD,Seal Design 82 kWh,turismo,49490,570,82,313,16.6,2026-12-08,https://www.unelectrico.es/coches/byd-seal-design-82-kwh/
+byd-sealion-7-comfort-82-kwh,BYD,Sealion 7 Comfort 82 kWh,turismo,47990,482,82,313,19.9,2026-12-08,https://www.unelectrico.es/coches/byd-sealion-7-comfort-82-kwh/
+byd-atto-3-comfort-60-kwh,BYD,Atto 3 Comfort 60 kWh,turismo,38990,420,60,204,16,2026-12-08,https://www.unelectrico.es/coches/byd-atto-3-comfort-60-kwh/
+mg-mg4-long-range-64-kwh,MG,MG4 Long Range 64 kWh,turismo,38190,452,64,190,16,2026-12-08,https://www.unelectrico.es/coches/mg4-long-range-64-kwh/
+leapmotor-b10-life-pro-56-kwh,Leapmotor,B10 Life Pro 56 kWh,turismo,27000,361,56,218,17.2,2026-12-08,https://www.unelectrico.es/coches/leapmotor-b10-life-pro-56-kwh/
+leapmotor-c10-pro-70-kwh,Leapmotor,C10 Pro 70 kWh,turismo,32900,424,70,218,19.8,2026-12-08,https://www.unelectrico.es/coches/leapmotor-c10-pro-70-kwh/
+dacia-spring-expression-24-kwh,Dacia,Spring Expression 24 kWh,turismo,17225,221,24,70,16,2026-12-08,https://www.unelectrico.es/coches/dacia-spring-expression-24-kwh/
+fiat-500e-berlina-42-kwh,Fiat,500e Berlina 42 kWh,turismo,31950,321,37,118,13.9,2026-12-08,https://www.unelectrico.es/coches/fiat-500e-berlina-42-kwh/
+jeep-avenger-longitude-54-kwh,Jeep,Avenger Longitude 54 kWh,turismo,38000,392,51,156,15,2026-12-08,https://www.unelectrico.es/coches/jeep-avenger-longitude-54-kwh/
+alfa-romeo-junior-elettrica-156-cv,Alfa Romeo,Junior Elettrica 156 CV,turismo,38500,414,51,156,15,2026-12-08,https://www.unelectrico.es/coches/alfa-romeo-junior-elettrica-156-cv/
+lancia-ypsilon-standard-156-cv,Lancia,Ypsilon Standard 156 CV,turismo,34500,402,48,156,14,2026-12-08,https://www.unelectrico.es/coches/lancia-ypsilon-standard-156-cv/
+ds-ds-3-e-tense-156-cv,DS,DS 3 E-Tense 156 CV,turismo,39975,402,51,156,16,2026-12-08,https://www.unelectrico.es/coches/ds-3-e-tense-156-cv/
+peugeot-e-308-style-156-cv,Peugeot,e-308 Style 156 CV,turismo,38540,450,54,156,14.4,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-308-style-156-cv/
+peugeot-e-3008-allure-73-kwh,Peugeot,e-3008 Allure 73 kWh,turismo,47430,526,73,213,18,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-3008-allure-73-kwh/
+citroen-e-berlingo-50-kwh,Citroën,ë-Berlingo 50 kWh,turismo,32671,345,50,136,16,2026-12-08,https://www.unelectrico.es/coches/citroen-e-berlingo-50-kwh/
+lexus-rz-e-premium-efficiency-77-kwh,Lexus,RZ e-Premium Efficiency 77 kWh,turismo,52000,575,77,,16,2026-12-08,https://www.unelectrico.es/coches/lexus-rz-e-premium-efficiency-77-kwh/
+omoda-5-ev-comfort-61-kwh,Omoda,5 EV Comfort 61 kWh,turismo,29990,430,61,204,16,2026-12-08,https://www.unelectrico.es/coches/omoda-5-ev-comfort-61-kwh/
+jaecoo-5-ev,Jaecoo,5 EV,turismo,34895,402,59,211,16,2026-12-08,https://www.unelectrico.es/coches/jaecoo-5-ev/
+lynk-co-02-core,Lynk & Co,02 Core,turismo,35495,435,65,272,16,2026-12-08,https://www.unelectrico.es/coches/lynk-co-02-core/
+fiat-e-doblo-combi-m-50-kwh,Fiat,E-Doblò Combi M 50 kWh,furgoneta,30250,334,50,136,18.4,2026-12-08,https://www.unelectrico.es/furgonetas/fiat-e-doblo-combi-m-50-kwh/
+peugeot-e-partner-m-standard-50-kwh,Peugeot,e-Partner M Standard 50 kWh,furgoneta,30799,336,50,136,18.5,2026-12-08,https://www.unelectrico.es/furgonetas/peugeot-e-partner-m-standard-50-kwh/
+renault-kangoo-van-e-tech-l1-45-kwh,Renault,Kangoo Van E-Tech L1 45 kWh,furgoneta,31185,300,45,122,15,2026-12-08,https://www.unelectrico.es/furgonetas/renault-kangoo-van-e-tech-l1-45-kwh/
+peugeot-e-expert-combi-standard-50-kwh,Peugeot,e-Expert Combi Standard 50 kWh,furgoneta,38431,224,50,136,23.6,2026-12-08,https://www.unelectrico.es/furgonetas/peugeot-e-expert-combi-standard-50-kwh/
+peugeot-e-expert-75-kwh-doble-cabina,Peugeot,e-Expert 75 kWh doble cabina,furgoneta,46499,352,75,136,27.3,2026-12-08,https://www.unelectrico.es/furgonetas/peugeot-e-expert-75-kwh-doble-cabina/
+citroen-e-jumper-110-kwh,Citroën,ë-Jumper 110 kWh,furgoneta,53199,409,110,270,27,2026-12-08,https://www.unelectrico.es/furgonetas/citroen-e-jumper-110-kwh/
+peugeot-e-boxer-110-kwh,Peugeot,e-Boxer 110 kWh,furgoneta,53200,409,110,270,27,2026-12-08,https://www.unelectrico.es/furgonetas/peugeot-e-boxer-110-kwh/
+fiat-e-ducato-110-kwh-furgon,Fiat,E-Ducato 110 kWh furgón L3H2,furgoneta,53945,378,97.8,279,29.4,2026-12-08,https://www.unelectrico.es/furgonetas/fiat-e-ducato-110-kwh-furgon-l3h2/
+mercedes-benz-evito-furgon-112-60-kwh,Mercedes-Benz,eVito Furgón 112 60 kWh,furgoneta,56428,302,60,116,21.4,2026-12-08,https://www.unelectrico.es/furgonetas/mercedes-benz-evito-furgon-112-60-kwh/
+mercedes-benz-evito-furgon-129-90-kwh,Mercedes-Benz,eVito Furgón 129 90 kWh,furgoneta,61455,471,90,204,26.7,2026-12-08,https://www.unelectrico.es/furgonetas/mercedes-benz-evito-furgon-129-90-kwh/
+mercedes-benz-esprinter-furgon-56-kwh,Mercedes-Benz,eSprinter Furgón 56 kWh,furgoneta,48565,219,56.3,136,27.2,2026-12-08,https://www.unelectrico.es/furgonetas/mercedes-benz-esprinter-furgon-56-kwh/
+mercedes-benz-esprinter-furgon-81-kwh-pro,Mercedes-Benz,eSprinter Furgón 81 kWh Pro,furgoneta,56165,300,80.4,136,28.4,2026-12-08,https://www.unelectrico.es/furgonetas/mercedes-benz-esprinter-furgon-81-kwh-pro/
+ford-e-transit-custom-83-kwh,Ford,E-Transit Custom 83 kWh,furgoneta,44756,373,71,136,22.1,2026-12-08,https://www.unelectrico.es/furgonetas/ford-e-transit-custom-83-kwh/
+volkswagen-id-buzz-cargo-corto-190-cv,Volkswagen,ID. Buzz Cargo corto 190 CV,furgoneta,43930,352,58,190,19.4,2026-12-08,https://www.unelectrico.es/furgonetas/volkswagen-id-buzz-cargo-corto-190-cv/
+volkswagen-id-buzz-cargo-corto-286-cv,Volkswagen,ID. Buzz Cargo corto 286 CV,furgoneta,49400,480,79,286,19.4,2026-12-08,https://www.unelectrico.es/furgonetas/volkswagen-id-buzz-cargo-corto-286-cv/
+toyota-proace-city-electric-van-l1,Toyota,Proace City Electric Van L1,furgoneta,28512,330,50,137,18.5,2026-12-08,https://www.unelectrico.es/furgonetas/toyota-proace-city-electric-van-l1/
+opel-movano-electric-l3h2,Opel,Movano Electric L3H2,furgoneta,53200,430,97.8,272,26.2,2026-12-08,https://www.unelectrico.es/furgonetas/opel-movano-electric-l3h2/
+citroen-e-jumpy-49-kwh-urban,Citroën,ë-Jumpy 49 kWh Urban,furgoneta,38499,226,49,136,23.6,2026-12-08,https://www.unelectrico.es/furgonetas/citroen-e-jumpy-49-kwh-urban/
+kia-pv5-cargo-51,Kia,"PV5 Cargo L2H1 Essential 51,5 kWh",furgoneta,32975,297,51.5,122,19,2026-12-08,https://www.unelectrico.es/furgonetas/kia-pv5-cargo-l2h1-essential-51-5-kwh/
+toyota-proace-electric-75,Toyota,Proace Electric 75 kWh Media,furgoneta,39323,347,75,136,24,2026-12-08,https://www.unelectrico.es/furgonetas/toyota-proace-electric-75-kwh-media/
+ford-e-transit-75,Ford,E-Transit 75 kWh Furgón L2,furgoneta,60839,317,75,184,25.5,2026-12-08,https://www.unelectrico.es/furgonetas/ford-e-transit-75-kwh-furgon-l2/
+geely-e5-pro,Geely,E5 Pro,turismo,37490,430,60,218,16,2026-12-08,https://www.unelectrico.es/coches/geely-e5-pro/
+changan-deepal-s05,Changan,Deepal S05 trasera,turismo,33748,485,69,272,16,2026-12-08,https://www.unelectrico.es/coches/changan-deepal-s05-trasera/
+byd-dolphin-surf-active,BYD,Dolphin Surf Active,turismo,20140,220,30,88,16,2026-12-08,https://www.unelectrico.es/coches/byd-dolphin-surf-active/
+hyundai-inster-klass,Hyundai,Inster Klass,turismo,25140,300,42,97,14.3,2026-12-08,https://www.unelectrico.es/coches/hyundai-inster-klass/
+renault-5-five-40-kwh,Renault,5 Five 40 kWh,turismo,25085,300,40,95,13.9,2026-12-08,https://www.unelectrico.es/coches/renault-5-five-40-kwh/
+leapmotor-b03x-pro-life,Leapmotor,B03X Pro Life,turismo,24900,292,39.8,177,16,2026-12-08,https://www.unelectrico.es/coches/leapmotor-b03x-pro-life/
+nissan-micra-acenta-40-kwh,Nissan,Micra Acenta 40 kWh,turismo,29100,319,40,122,14.3,2026-12-08,https://www.unelectrico.es/coches/nissan-micra-acenta-40-kwh/
+kia-ev5-air-81-kwh,Kia,"EV5 Air 81,4 kWh",turismo,46070,530,78,217,16.9,2026-12-08,https://www.unelectrico.es/coches/kia-ev5-air-81-4-kwh/
+kia-ev9-gt-line-awd-99-kwh,Kia,"EV9 GT-Line AWD 99,8 kWh",turismo,85185,521,96,385,21.7,2026-12-08,https://www.unelectrico.es/coches/kia-ev9-gt-line-awd-99-8-kwh/
+hyundai-ioniq-3-select-42-kwh,Hyundai,Ioniq 3 Select 42 kWh,turismo,29995,344,42.2,147,14.1,2026-12-08,https://www.unelectrico.es/coches/hyundai-ioniq-3-select-42-kwh/
+hyundai-ioniq-3-select-61-kwh,Hyundai,Ioniq 3 Select 61 kWh,turismo,33995,497,61,135,13.7,2026-12-08,https://www.unelectrico.es/coches/hyundai-ioniq-3-select-61-kwh/
+nissan-townstar-ev-furgon-l1-45-kwh,Nissan,Townstar EV furgón L1 45 kWh,furgoneta,35850,288,45,122,22,2026-12-08,https://www.unelectrico.es/furgonetas/nissan-townstar-ev-furgon-l1-45-kwh/
+ford-e-transit-courier-49-kwh,Ford,E-Transit Courier 49 kWh,furgoneta,30649,325,49,136,17.7,2026-12-08,https://www.unelectrico.es/furgonetas/ford-e-transit-courier-49-kwh/
+opel-combo-electric-cargo-m-50-kwh,Opel,Combo Electric Cargo M 50 kWh,furgoneta,30800,336,50.8,136,22,2026-12-08,https://www.unelectrico.es/furgonetas/opel-combo-electric-cargo-m-50-kwh/
+citroen-e-berlingo-van-m-50-kwh,Citroën,ë-Berlingo Van M 50 kWh,furgoneta,30799,336,50,136,18.4,2026-12-08,https://www.unelectrico.es/furgonetas/citroen-e-berlingo-van-m-50-kwh/
+mini-aceman-se,Mini,Aceman SE,turismo,36020,400,49.2,218,14.2,2026-12-08,https://www.unelectrico.es/coches/mini-aceman-se/
+mini-countryman-e,Mini,Countryman E,turismo,39910,501,64.7,204,16,2026-12-08,https://www.unelectrico.es/coches/mini-countryman-e/
+peugeot-e-rifter-allure-standard,Peugeot,e-Rifter Allure Standard,turismo,38830,339,50,136,16,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-rifter-allure-standard/
+opel-combo-life-electric,Opel,Combo Life Electric,turismo,37691,337,50,136,16,2026-12-08,https://www.unelectrico.es/coches/opel-combo-life-electric/
+toyota-proace-city-verso-electric-l1,Toyota,Proace City Verso Electric L1,turismo,38500,330,50,136,16,2026-12-08,https://www.unelectrico.es/coches/toyota-proace-city-verso-electric-l1/
+ford-e-tourneo-courier-trend,Ford,E-Tourneo Courier Trend,turismo,38660,320,46,136,16,2026-12-08,https://www.unelectrico.es/coches/ford-e-tourneo-courier-trend/
+citroen-e-c4-x-max,Citroën,ë-C4 X Max 54 kWh,turismo,38630,424,54,156,14.6,2026-12-08,https://www.unelectrico.es/coches/citroen-e-c4-x-max-54-kwh/
+citroen-e-c5-aircross-you,Citroën,ë-C5 Aircross You,turismo,43390,520,73,210,16,2026-12-08,https://www.unelectrico.es/coches/citroen-e-c5-aircross-you/
+peugeot-e-5008-style,Peugeot,E-5008 Style 73 kWh,turismo,48640,500,73,213,17.9,2026-12-08,https://www.unelectrico.es/coches/peugeot-e-5008-style-73-kwh/
+opel-astra-electric-edition,Opel,Astra Electric Edition 58 kWh,turismo,39900,454,58,156,16,2026-12-08,https://www.unelectrico.es/coches/opel-astra-electric-edition-58-kwh/
+fiat-600e-pop,Fiat,600e Pop 54 kWh,turismo,32400,406,54,156,16,2026-12-08,https://www.unelectrico.es/coches/fiat-600e-pop-54-kwh/
+jeep-compass-electric-altitude,Jeep,Compass Electric Altitude 74 kWh,turismo,50600,500,74,213,16,2026-12-08,https://www.unelectrico.es/coches/jeep-compass-electric-altitude-74-kwh/
+abarth-600e-competizione,Abarth,600e Competizione,turismo,45600,319,54,281,18.8,2026-12-08,https://www.unelectrico.es/coches/abarth-600e-competizione/
