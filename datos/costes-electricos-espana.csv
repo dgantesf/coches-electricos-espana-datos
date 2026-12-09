@@ -1,0 +1,133 @@
+﻿id,marca,version,tipo,gasto_uso_eur_mes,gasto_uso_combustion_equivalente_eur_mes,coste_total_compra_eur_mes,bateria_recambio_estimada_min_eur,bateria_recambio_estimada_max_eur,cuota_renting_publicada_eur_mes_sin_iva,renting_meses,renting_km_anio,renting_fuente,fecha
+ec3,Citroën,ë-C3 You,turismo,82,183,343,7700,13200,,,,,2026-12-09
+ec3air,Citroën,ë-C3 Aircross You,turismo,85,197,420,,,,,,,2026-12-09
+ec4,Citroën,ë-C4 You,turismo,84,199,454,8800,15000,,,,,2026-12-09
+e208,Peugeot,e-208 Style 156,turismo,89,184,544,8900,15300,,,,,2026-12-09
+e2008,Peugeot,e-2008,turismo,92,199,590,9500,16200,,,,,2026-12-09
+spring,Dacia,Spring Extreme,turismo,71,178,316,4200,7200,304,60,10000,Total Renting,2026-12-09
+inster,Hyundai,Inster Maxx,turismo,82,177,444,,,353,60,10000,Total Renting,2026-12-09
+panda,Fiat,Grande Panda Standard,turismo,84,195,379,7700,13200,,,,,2026-12-09
+mg4,MG,MG4 Urban 54 kWh,turismo,86,208,445,9500,16200,,,,,2026-12-09
+twingo,Renault,Twingo E-Tech,turismo,81,193,324,,,,,,,2026-12-09
+r5,Renault,5 Evolution,turismo,87,179,483,9100,15600,,,,,2026-12-09
+b05,Leapmotor,B05 ProMax,turismo,87,200,481,,,509,60,10000,Total Renting,2026-12-09
+t03,Leapmotor,T03 Standard,turismo,79,191,316,6500,11200,350,60,10000,Total Renting,2026-12-09
+e2,Geely,E2 Standard,turismo,81,194,349,,,,,,,2026-12-09
+dolphin,BYD,Dolphin Surf Boost,turismo,82,174,394,7600,13000,,,,,2026-12-09
+atto2,BYD,Atto 2 Active,turismo,87,200,470,7900,13500,,,,,2026-12-09
+ev3,Kia,EV3 Air 81 kWh,turismo,92,207,616,14200,24400,,,,,2026-12-09
+model3,Tesla,Model 3 RWD,turismo,88,216,554,10500,18000,569,,,Total Renting,2026-12-09
+chr,Toyota,C-HR+ Advance,turismo,88,206,590,13500,23100,,,,,2026-12-09
+volkswagen-id-3-neo-life-52-kwh,Volkswagen,ID.3 Neo Life 52 kWh,turismo,80,203,533,8800,15000,,,,,2026-12-09
+volkswagen-id-3-neo-life-79-kwh,Volkswagen,ID.3 Neo Life 79 kWh,turismo,88,209,639,13800,23700,,,,,2026-12-09
+volkswagen-id-polo-life,Volkswagen,ID. Polo Life,turismo,88,204,531,9100,15600,,,,,2026-12-09
+volkswagen-id-polo-match,Volkswagen,ID. Polo Match,turismo,78,196,414,6500,11100,,,,,2026-12-09
+volkswagen-id-4-pro,Volkswagen,ID.4 Pro,turismo,98,210,661,13500,23100,,,,,2026-12-09
+volkswagen-id-7-pro-s,Volkswagen,ID.7 Pro S,turismo,101,220,828,15100,25800,,,,,2026-12-09
+skoda-elroq-50,Skoda,Elroq 50,turismo,90,202,523,9100,15600,499,,,Athlon,2026-12-09
+skoda-elroq-85,Skoda,Elroq 85,turismo,98,210,658,13500,23100,499,,,Athlon,2026-12-09
+skoda-enyaq-85,Skoda,Enyaq 85,turismo,97,212,693,13500,23100,,,,,2026-12-09
+cupra-born-e-boost-63-kwh,Cupra,Born E-Boost 63 kWh,turismo,96,204,543,10300,17700,518,60,10000,Total Renting,2026-12-09
+cupra-tavascan-endurance,Cupra,Tavascan Endurance,turismo,100,214,725,13500,23100,638,60,10000,Total Renting,2026-12-09
+opel-corsa-electric-edition,Opel,Corsa Electric Edition,turismo,89,202,533,8100,13800,,,,,2026-12-09
+opel-mokka-electric-edition,Opel,Mokka Electric Edition,turismo,91,204,568,8900,15300,,,,,2026-12-09
+opel-frontera-electric-edition-54-kwh,Opel,Frontera Electric Edition 54 kWh,turismo,87,200,490,9500,16200,,,,,2026-12-09
+renault-4-e-tech-evolution-40-kwh,Renault,4 E-Tech Evolution 40 kWh,turismo,81,199,466,7000,12000,,,,,2026-12-09
+renault-4-e-tech-iconic-52-kwh,Renault,4 E-Tech Iconic 52 kWh,turismo,88,204,556,9100,15600,,,,,2026-12-09
+renault-megane-e-tech-techno-67-kwh-lfp,Renault,Megane E-Tech Techno 67 kWh LFP,turismo,93,212,568,11700,20100,,,,,2026-12-09
+renault-scenic-e-tech-techno-87-kwh,Renault,Scenic E-Tech Techno 87 kWh,turismo,98,210,661,15600,26700,,,,,2026-12-09
+mini-cooper-se,Mini,Cooper SE,turismo,85,203,536,9500,16200,,,,,2026-12-09
+smart-1-pure,Smart,#1 Pure,turismo,97,205,564,8600,14700,,,,,2026-12-09
+smart-3-pro,Smart,#3 Pro,turismo,98,209,621,8600,14700,,,,,2026-12-09
+volvo-ex30-essential,Volvo,EX30 Essential,turismo,95,205,542,8900,15300,,,,,2026-12-09
+nissan-leaf-engage-52-kwh,Nissan,Leaf Engage 52 kWh,turismo,91,204,559,9100,15600,,,,,2026-12-09
+ford-puma-gen-e,Ford,Puma Gen-E,turismo,83,203,527,8200,14000,363,,,Total Renting,2026-12-09
+ford-explorer-select-210-kw,Ford,Explorer Select 210 kW,turismo,101,214,730,13800,23700,457,60,10000,Avanti Renting,2026-12-09
+bmw-ix1-edrive20,BMW,iX1 eDrive20,turismo,103,212,721,11400,19500,,,,,2026-12-09
+mercedes-benz-cla-250,Mercedes-Benz,CLA 250+,turismo,94,216,771,14900,25500,,,,,2026-12-09
+mercedes-benz-c-400-4matic,Mercedes-Benz,Clase C eléctrico C 400 4MATIC,turismo,113,230,969,16500,28200,,,,,2026-12-09
+xpeng-g6-rwd-long-range,Xpeng,G6 RWD Long Range,turismo,100,212,686,,,,,,,2026-12-09
+zeekr-x-long-range,Zeekr,X Long Range,turismo,98,210,636,12100,20700,,,,,2026-12-09
+mg-mg4-electric-49-kwh-standard,MG,MG4 Electric 49 kWh Standard,turismo,88,211,491,8600,14700,,,,,2026-12-09
+toyota-bz4x-advance-69-kwh,Toyota,bZ4X Advance 69 kWh,turismo,89,206,585,12100,20700,,,,,2026-12-09
+hyundai-kona-electrico-48-kwh,Hyundai,Kona Eléctrico 48 kWh,turismo,86,199,468,8400,14400,,,,,2026-12-09
+hyundai-ioniq-5-light-63-kwh,Hyundai,Ioniq 5 Light 63 kWh,turismo,95,208,652,11000,18900,,,,,2026-12-09
+hyundai-ioniq-6-light-60-kwh,Hyundai,Ioniq 6 Light 60 kWh,turismo,81,202,515,11000,18900,,,,,2026-12-09
+kia-ev3-air-58-kwh,Kia,EV3 Air 58 kWh,turismo,92,205,559,9600,16500,,,,,2026-12-09
+kia-ev4-air-58-kwh,Kia,EV4 Air 58 kWh,turismo,90,205,577,9600,16500,,,,,2026-12-09
+kia-ev4-air-81-kwh,Kia,EV4 Air 81 kWh,turismo,94,209,643,13700,23400,,,,,2026-12-09
+kia-ev6-air-63-kwh-rwd,Kia,EV6 Air 63 kWh RWD,turismo,100,210,709,11000,18900,,,,,2026-12-09
+kia-ev2-air-42-kwh,Kia,EV2 Air 42 kWh,turismo,85,199,462,7200,12300,,,,,2026-12-09
+tesla-model-y-standard,Tesla,Model Y Standard,turismo,96,207,609,10900,18600,632,,,Total Renting,2026-12-09
+tesla-model-y-premium-awd,Tesla,Model Y Premium AWD,turismo,110,220,766,13700,23400,632,,,Total Renting,2026-12-09
+tesla-model-3-gran-autonomia-rwd,Tesla,Model 3 Gran Autonomía RWD,turismo,93,221,655,13700,23400,569,,,Total Renting,2026-12-09
+byd-dolphin-comfort-60-kwh,BYD,Dolphin Comfort 60 kWh,turismo,92,205,555,10500,18000,,,,,2026-12-09
+byd-seal-comfort-61-kwh,BYD,Seal Comfort 61 kWh,turismo,94,208,620,10700,18300,577,60,10000,Total Renting,2026-12-09
+byd-seal-design-82-kwh,BYD,Seal Design 82 kWh,turismo,103,214,718,14400,24600,577,60,10000,Total Renting,2026-12-09
+byd-sealion-7-comfort-82-kwh,BYD,Sealion 7 Comfort 82 kWh,turismo,111,213,708,14400,24600,669,,,Total Renting,2026-12-09
+byd-atto-3-comfort-60-kwh,BYD,Atto 3 Comfort 60 kWh,turismo,93,205,583,10500,18000,,,,,2026-12-09
+mg-mg4-long-range-64-kwh,MG,MG4 Long Range 64 kWh,turismo,92,215,573,11200,19200,,,,,2026-12-09
+leapmotor-b10-life-pro-56-kwh,Leapmotor,B10 Life Pro 56 kWh,turismo,89,199,437,9800,16800,537,,,Total Renting,2026-12-09
+leapmotor-c10-pro-70-kwh,Leapmotor,C10 Pro 70 kWh,turismo,99,202,517,12300,21000,608,,,Total Renting,2026-12-09
+dacia-spring-expression-24-kwh,Dacia,Spring Expression 24 kWh,turismo,78,176,310,4200,7200,304,60,10000,Total Renting,2026-12-09
+fiat-500e-berlina-42-kwh,Fiat,500e Berlina 42 kWh,turismo,82,200,488,6500,11100,,,,,2026-12-09
+jeep-avenger-longitude-54-kwh,Jeep,Avenger Longitude 54 kWh,turismo,89,204,567,8900,15300,,,,,2026-12-09
+alfa-romeo-junior-elettrica-156-cv,Alfa Romeo,Junior Elettrica 156 CV,turismo,90,205,574,8900,15300,,,,,2026-12-09
+lancia-ypsilon-standard-156-cv,Lancia,Ypsilon Standard 156 CV,turismo,85,202,521,8400,14400,,,,,2026-12-09
+ds-ds-3-e-tense-156-cv,DS,DS 3 E-Tense 156 CV,turismo,93,205,595,8900,15300,,,,,2026-12-09
+peugeot-e-308-style-156-cv,Peugeot,e-308 Style 156 CV,turismo,88,205,573,9500,16200,,,,,2026-12-09
+peugeot-e-3008-allure-73-kwh,Peugeot,e-3008 Allure 73 kWh,turismo,103,210,694,12800,21900,,,,,2026-12-09
+citroen-e-berlingo-50-kwh,Citroën,ë-Berlingo 50 kWh,turismo,88,200,503,8800,15000,,,,,2026-12-09
+lexus-rz-e-premium-efficiency-77-kwh,Lexus,RZ e-Premium Efficiency 77 kWh,turismo,100,212,744,13500,23100,694,60,10000,Avanti Renting,2026-12-09
+omoda-5-ev-comfort-61-kwh,Omoda,5 EV Comfort 61 kWh,turismo,88,200,471,10700,18300,467,,,Total Renting,2026-12-09
+jaecoo-5-ev,Jaecoo,5 EV,turismo,91,204,533,10300,17700,500,60,10000,Total Renting,2026-12-09
+lynk-co-02-core,Lynk & Co,02 Core,turismo,92,205,541,11400,19500,,,,,2026-12-09
+fiat-e-doblo-combi-m-50-kwh,Fiat,E-Doblò Combi M 50 kWh,furgoneta,141,308,527,8800,15000,,,,,2026-12-09
+peugeot-e-partner-m-standard-50-kwh,Peugeot,e-Partner M Standard 50 kWh,furgoneta,141,268,534,8800,15000,,,,,2026-12-09
+renault-kangoo-van-e-tech-l1-45-kwh,Renault,Kangoo Van E-Tech L1 45 kWh,furgoneta,126,258,524,7900,13500,,,,,2026-12-09
+peugeot-e-expert-combi-standard-50-kwh,Peugeot,e-Expert Combi Standard 50 kWh,furgoneta,169,364,652,8800,15000,,,,,2026-12-09
+peugeot-e-expert-75-kwh-doble-cabina,Peugeot,e-Expert 75 kWh doble cabina,furgoneta,190,370,770,13100,22500,,,,,2026-12-09
+citroen-e-jumper-110-kwh,Citroën,ë-Jumper 110 kWh,furgoneta,196,377,855,19300,33000,,,,,2026-12-09
+peugeot-e-boxer-110-kwh,Peugeot,e-Boxer 110 kWh,furgoneta,196,461,855,19300,33000,,,,,2026-12-09
+fiat-e-ducato-110-kwh-furgon,Fiat,E-Ducato 110 kWh furgón L3H2,furgoneta,207,462,874,17100,29300,,,,,2026-12-09
+mercedes-benz-evito-furgon-112-60-kwh,Mercedes-Benz,eVito Furgón 112 60 kWh,furgoneta,171,337,868,10500,18000,,,,,2026-12-09
+mercedes-benz-evito-furgon-129-90-kwh,Mercedes-Benz,eVito Furgón 129 90 kWh,furgoneta,199,342,956,15800,27000,,,,,2026-12-09
+mercedes-benz-esprinter-furgon-56-kwh,Mercedes-Benz,eSprinter Furgón 56 kWh,furgoneta,191,374,795,9900,16900,,,,,2026-12-09
+mercedes-benz-esprinter-furgon-81-kwh-pro,Mercedes-Benz,eSprinter Furgón 81 kWh Pro,furgoneta,202,381,896,14100,24100,,,,,2026-12-09
+ford-e-transit-custom-83-kwh,Ford,E-Transit Custom 83 kWh,furgoneta,166,345,725,12400,21300,431,60,10000,Total Renting,2026-12-09
+volkswagen-id-buzz-cargo-corto-190-cv,Volkswagen,ID. Buzz Cargo corto 190 CV,furgoneta,156,339,705,10200,17400,,,,,2026-12-09
+volkswagen-id-buzz-cargo-corto-286-cv,Volkswagen,ID. Buzz Cargo corto 286 CV,furgoneta,161,345,774,13800,23700,,,,,2026-12-09
+toyota-proace-city-electric-van-l1,Toyota,Proace City Electric Van L1,furgoneta,140,271,506,8800,15000,,,,,2026-12-09
+opel-movano-electric-l3h2,Opel,Movano Electric L3H2,furgoneta,192,461,851,17100,29300,,,,,2026-12-09
+citroen-e-jumpy-49-kwh-urban,Citroën,ë-Jumpy 49 kWh Urban,furgoneta,169,314,653,8600,14700,,,,,2026-12-09
+kia-pv5-cargo-51,Kia,"PV5 Cargo L2H1 Essential 51,5 kWh",furgoneta,145,277,564,9000,15500,,,,,2026-12-09
+toyota-proace-electric-75,Toyota,Proace Electric 75 kWh Media,furgoneta,171,365,665,13100,22500,,,,,2026-12-09
+ford-e-transit-75,Ford,E-Transit 75 kWh Furgón L2,furgoneta,193,465,943,13100,22500,,,,,2026-12-09
+geely-e5-pro,Geely,E5 Pro,turismo,92,205,565,10500,18000,,,,,2026-12-09
+changan-deepal-s05,Changan,Deepal S05 trasera,turismo,91,204,519,12100,20700,,,,,2026-12-09
+byd-dolphin-surf-active,BYD,Dolphin Surf Active,turismo,81,172,347,5300,9000,,,,,2026-12-09
+hyundai-inster-klass,Hyundai,Inster Klass,turismo,79,175,404,7400,12600,353,60,10000,Total Renting,2026-12-09
+renault-5-five-40-kwh,Renault,5 Five 40 kWh,turismo,78,175,403,7000,12000,,,,,2026-12-09
+leapmotor-b03x-pro-life,Leapmotor,B03X Pro Life,turismo,85,197,408,7000,11900,,,,,2026-12-09
+nissan-micra-acenta-40-kwh,Nissan,Micra Acenta 40 kWh,turismo,81,198,454,7000,12000,345,60,10000,Total Renting,2026-12-09
+kia-ev5-air-81-kwh,Kia,"EV5 Air 81,4 kWh",turismo,100,210,674,13700,23400,,,,,2026-12-09
+kia-ev9-gt-line-awd-99-kwh,Kia,"EV9 GT-Line AWD 99,8 kWh",turismo,138,236,1176,16800,28800,,,,,2026-12-09
+hyundai-ioniq-3-select-42-kwh,Hyundai,Ioniq 3 Select 42 kWh,turismo,82,200,466,7400,12700,,,,,2026-12-09
+hyundai-ioniq-3-select-61-kwh,Hyundai,Ioniq 3 Select 61 kWh,turismo,83,201,514,10700,18300,,,,,2026-12-09
+nissan-townstar-ev-furgon-l1-45-kwh,Nissan,Townstar EV furgón L1 45 kWh,furgoneta,159,312,612,7900,13500,377,60,10000,Total Renting,2026-12-09
+ford-e-transit-courier-49-kwh,Ford,E-Transit Courier 49 kWh,furgoneta,138,308,529,8600,14700,438,60,15000,Total Renting,2026-12-09
+opel-combo-electric-cargo-m-50-kwh,Opel,Combo Electric Cargo M 50 kWh,furgoneta,156,308,549,8900,15200,527,60,10000,Total Renting,2026-12-09
+citroen-e-berlingo-van-m-50-kwh,Citroën,ë-Berlingo Van M 50 kWh,furgoneta,141,308,533,8800,15000,539,60,10000,Avanti Renting,2026-12-09
+mini-aceman-se,Mini,Aceman SE,turismo,87,204,542,8600,14800,,,,,2026-12-09
+mini-countryman-e,Mini,Countryman E,turismo,94,206,595,11300,19400,,,,,2026-12-09
+peugeot-e-rifter-allure-standard,Peugeot,e-Rifter Allure Standard,turismo,92,205,580,8800,15000,,,,,2026-12-09
+opel-combo-life-electric,Opel,Combo Life Electric,turismo,91,204,566,8800,15000,,,,,2026-12-09
+toyota-proace-city-verso-electric-l1,Toyota,Proace City Verso Electric L1,turismo,91,204,576,8800,15000,,,,,2026-12-09
+ford-e-tourneo-courier-trend,Ford,E-Tourneo Courier Trend,turismo,91,204,578,8100,13800,,,,,2026-12-09
+citroen-e-c4-x-max,Citroën,ë-C4 X Max 54 kWh,turismo,89,205,574,9500,16200,,,,,2026-12-09
+citroen-e-c5-aircross-you,Citroën,ë-C5 Aircross You,turismo,96,208,638,12800,21900,,,,,2026-12-09
+peugeot-e-5008-style,Peugeot,E-5008 Style 73 kWh,turismo,104,211,708,12800,21900,,,,,2026-12-09
+opel-astra-electric-edition,Opel,Astra Electric Edition 58 kWh,turismo,93,205,594,10200,17400,,,,,2026-12-09
+fiat-600e-pop,Fiat,600e Pop 54 kWh,turismo,89,201,501,9500,16200,,,,,2026-12-09
+jeep-compass-electric-altitude,Jeep,Compass Electric Altitude 74 kWh,turismo,100,212,728,13000,22200,,,,,2026-12-09
+abarth-600e-competizione,Abarth,600e Competizione,turismo,106,211,675,9500,16200,,,,,2026-12-09

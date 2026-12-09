@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Descargar CSV de unelectrico.es
         run: |
-          for f in barometro-electricos-usados-mensual barometro-electricos-usados-provincias precios-electricos-espana precios-electricos-segunda-mano-por-modelo indice-precios-electricos-segunda-mano; do
+          for f in costes-electricos-espana barometro-electricos-usados-mensual barometro-electricos-usados-provincias precios-electricos-espana precios-electricos-segunda-mano-por-modelo indice-precios-electricos-segunda-mano; do
             curl -fsSL "https://www.unelectrico.es/datos-abiertos/$f.csv" -o "datos/$f.csv.tmp" && [ -s "datos/$f.csv.tmp" ] && mv "datos/$f.csv.tmp" "datos/$f.csv" || rm -f "datos/$f.csv.tmp"
           done
       - name: Guardar cambios
